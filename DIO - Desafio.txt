@@ -1,0 +1,22 @@
+Quero que a IA analise um inventário de equipamentos eletromédicos para identificar em quais meses deve-se fazer manutenção preventiva, e quando deverá começar a busca por empresas que prestam esse serviço..
+
+O resultado será usado pela equipe de engenharia para apoiar a gestão do parque hospitalar.
+
+A entrega deve conter um resumo executivo, uma tabela dos tipos de equipamentos e meses de manutenção e contato das empreasas.
+
+O resultado será considerado bom se for claro, organizado e de fácil implementação.
+
+
+Contexto: Estou trabalhando com gestão de equipamentos médicos e preciso organizar o calendário de manutenções preventivas.
+
+Dados disponíveis: A base contém tipos de equipamentos, data da última e próxima MP, setor que o equipamento se encontra, modelo, SN.
+
+Critérios de análise: A IA deve classificar os feedbacks por urgência.
+
+Cuidados e restrições:
+
+Use apenas os dados fornecidos.
+Não invente números, causas ou conclusões.
+Não exponha dados pessoais ou sensíveis.
+Se houver informação insuficiente, indique a limitação.
+Use linguagem executiva.
